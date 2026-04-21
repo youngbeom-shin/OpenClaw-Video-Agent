@@ -1,0 +1,8 @@
+INPUT_DIR = "./data/input"
+OUTPUT_DIR = "./data/output"
+
+FRAME_INTERVAL = 1
+PERSON_CONFIDENCE = 0.3
+
+MAX_GAP = 3
+MIN_DURATION = 2
